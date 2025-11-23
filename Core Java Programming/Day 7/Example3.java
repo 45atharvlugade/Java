@@ -1,0 +1,7 @@
+public class Example3{
+       public static void main(String... args){
+               System.out.println("   ***********************  ");
+               System.out.println("*  Atharv Raghunath Lugade *");
+               System.out.println("   ***********************  ");
+       }
+}
